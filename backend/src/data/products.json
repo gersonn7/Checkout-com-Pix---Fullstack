@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Big Tasty",
+    "description": "Hambúrguer com carne bovina, queijo, alface, tomate e molho especial.",
+    "price": 20.00,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
+    "category": "burger"
+  },
+  {
+    "id": 2,
+    "name": "Cheeseburger",
+    "description": "Hambúrguer clássico com queijo derretido.",
+    "price": 15.00,
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349",
+    "category": "burger"
+  },
+  {
+    "id": 3,
+    "name": "Duplo Bacon Burger",
+    "description": "Hambúrguer duplo com bacon crocante e queijo.",
+    "price": 25.00,
+    "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086",
+    "category": "burger"
+  },
+  {
+    "id": 4,
+    "name": "Batata Frita Pequena",
+    "description": "Porção pequena de batata frita crocante.",
+    "price": 8.00,
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877",
+    "category": "side"
+  },
+  {
+    "id": 5,
+    "name": "Batata Frita Grande",
+    "description": "Porção grande de batata frita crocante.",
+    "price": 12.00,
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877",
+    "category": "side"
+  },
+  {
+    "id": 6,
+    "name": "Onion Rings",
+    "description": "Anéis de cebola empanados e crocantes.",
+    "price": 14.00,
+    "image": "https://images.unsplash.com/photo-1639024471283-03518883512d",
+    "category": "side"
+  },
+  {
+    "id": 7,
+    "name": "Pizza Calabresa",
+    "description": "Pizza com calabresa, queijo mussarela e molho de tomate.",
+    "price": 35.00,
+    "image": "https://blog.novasafra.com.br/wp-content/uploads/2016/01/accb7d_37d37d9f1001e88384dafc6e5cc60c4f.jpg_1024.jpg",
+    "category": "pizza"
+  },
+  {
+    "id": 8,
+    "name": "Pizza Margherita",
+    "description": "Pizza clássica com tomate, queijo e manjericão.",
+    "price": 32.00,
+    "image": "https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480/img/recipe/ras/Assets/5802fab5-fdce-468a-a830-43e8001f5a72/Derivates/c00dc34a-e73d-42f0-a86e-e2fd967d33fe.jpg",
+    "category": "pizza"
+  },
+  {
+    "id": 9,
+    "name": "Pizza Quatro Queijos",
+    "description": "Pizza com mistura de quatro queijos especiais.",
+    "price": 38.00,
+    "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65",
+    "category": "pizza"
+  },
+  {
+    "id": 10,
+    "name": "Hot Dog Tradicional",
+    "description": "Cachorro-quente com salsicha, molho e batata palha.",
+    "price": 12.00,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRct2Rx45is3X8jb-excx8ph-Exlh3Dj0jww&s",
+    "category": "hotdog"
+  },
+  {
+    "id": 11,
+    "name": "Hot Dog Especial",
+    "description": "Cachorro-quente com bacon, queijo e molho especial.",
+    "price": 16.00,
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349",
+    "category": "hotdog"
+  },
+  {
+    "id": 12,
+    "name": "Refrigerante Lata",
+    "description": "Refrigerante gelado 350ml.",
+    "price": 6.00,
+    "image": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e",
+    "category": "drink"
+  },
+  {
+    "id": 13,
+    "name": "Refrigerante 600ml",
+    "description": "Refrigerante gelado 600ml.",
+    "price": 8.00,
+    "image": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e",
+    "category": "drink"
+  },
+  {
+    "id": 14,
+    "name": "Suco Natural de Laranja",
+    "description": "Suco natural feito na hora.",
+    "price": 10.00,
+    "image": "https://images.unsplash.com/photo-1600271886742-f049cd451bba",
+    "category": "drink"
+  },
+  {
+    "id": 15,
+    "name": "Milkshake de Chocolate",
+    "description": "Milkshake cremoso de chocolate.",
+    "price": 14.00,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699",
+    "category": "drink"
+  },
+  {
+    "id": 16,
+    "name": "Milkshake de Morango",
+    "description": "Milkshake cremoso de morango.",
+    "price": 14.00,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699",
+    "category": "drink"
+  },
+  {
+    "id": 17,
+    "name": "Açaí Médio",
+    "description": "Açaí com granola e banana.",
+    "price": 18.00,
+    "image": "https://media-cdn.tripadvisor.com/media/photo-s/13/87/76/04/acai-copo-grande.jpg",
+    "category": "dessert"
+  },
+  {
+    "id": 18,
+    "name": "Açaí Grande",
+    "description": "Açaí grande com frutas e leite condensado.",
+    "price": 22.00,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1HLkaYRGKlsRxCk6D9nxkXO2Hdr2hbBA4jw&s",
+    "category": "dessert"
+  },
+  {
+    "id": 19,
+    "name": "Brownie de Chocolate",
+    "description": "Brownie artesanal com chocolate meio amargo.",
+    "price": 9.00,
+    "image": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52",
+    "category": "dessert"
+  },
+  {
+    "id": 20,
+    "name": "Sorvete 2 Bolas",
+    "description": "Sorvete cremoso com dois sabores.",
+    "price": 11.00,
+    "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb",
+    "category": "dessert"
+  }
+]
